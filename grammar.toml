@@ -1,0 +1,3 @@
+# Tree-sitter grammar source for batch
+repo = "https://github.com/wharflab/tree-sitter-batch"
+rev = "2aa22f00d7f5bbe58556b8eef0b1fc1629508603"
